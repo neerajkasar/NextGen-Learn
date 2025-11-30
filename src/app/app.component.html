@@ -1,0 +1,45 @@
+<header class="main-header">
+  <nav class="navbar">
+    <div class="nav-brand">
+      <div class="logo"></div>
+      <span class="brand-text">SkillForge</span>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="#" routerLink="/courses">Explore</a></li>
+      <li><a href="#" routerLink="/categories">Categories</a></li>
+      <li><a href="#" routerLink="/teach">Teach</a></li>
+      <li><a href="#" routerLink="/signin">Sign in</a></li>
+      <li><button class="btn-primary">Get started</button></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="main-content">
+  <section class="hero-section">
+    <div class="hero-content">
+      <h1>Learn anything. Build your future.</h1>
+      <p>Discover expert-led courses to master development, design, product, and more.</p>
+      
+      <div class="search-bar">
+        <input type="text" placeholder="Search courses, topics, or instructors" [(ngModel)]="searchQuery">
+        <button class="btn-search">Search</button>
+      </div>
+      
+      <div class="stats">
+        <span>🟢 1,200+ courses</span>
+        <span>🔵 300k learners</span>
+        <span>🟡 Career-focused paths</span>
+      </div>
+    </div>
+    
+    <div class="course-grid">
+      <div class="course-card" *ngFor="let course of featuredCourses">
+        <div class="course-thumbnail [course.color]"></div>
+        <div class="course-info">
+          <span class="course-tag">{{course.tag}}</span>
+          <h3>{{course.title}}</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
